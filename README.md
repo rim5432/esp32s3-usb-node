@@ -88,11 +88,14 @@ COMPLETION.md            the final gate results, part by part
   the JITX packages).
 - **Not included:** [JITX Skills](https://github.com/JITx-Inc/jitx-skills),
   JITX's own tooling, distributed separately under a proprietary licence.
-  `scripts/audit_board.py` and `scripts/layout/summary.py` call into it
-  (expected at `.third_party/jitx-skills`), and the two gate scripts it
-  provides (`check.py`, `grep_gates.py`) are kept out of this repository for
-  that reason. With the skills installed both work unchanged; without them,
-  the commands below still build, export and check the board.
+  `scripts/audit_board.py` and `scripts/layout/summary.py` call into it. They
+  look for it in this project's `.third_party/` first, then in the nearest
+  directory above the project that carries a `.jitx-workspace` marker (the
+  layout used when several boards share one toolchain), so either layout
+  works. The two gate scripts it provides (`check.py`, `grep_gates.py`) are
+  kept out of this repository for the same reason. With the skills installed
+  both work unchanged; without them, the commands below still build, export
+  and check the board.
 
 ## Build, export, preview
 

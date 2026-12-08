@@ -2,8 +2,18 @@
 # Wait for the session, apply the floorplan, and report overlaps, the stitch
 # grid and stitch/pad conflicts. Usage: bash scripts/layout/refresh.sh
 set -u
-cd "$(dirname "$0")/../.." || exit 1
-PY=.venv/Scripts/python.exe
+ROOT=$(cd "$(dirname "$0")/../.." && pwd) || exit 1
+cd "$ROOT" || exit 1
+# The venv is shared at the workspace root when this project lives in one
+# (projects/<name>); a project cloned on its own keeps its own .venv.
+PY=""
+for dir in "$ROOT" "$(dirname "$ROOT")" "$(dirname "$(dirname "$ROOT")")"; do
+  if [ -f "$dir/.jitx-workspace" ] && [ -x "$dir/.venv/Scripts/python.exe" ]; then
+    PY="$dir/.venv/Scripts/python.exe"
+    break
+  fi
+done
+: "${PY:=$ROOT/.venv/Scripts/python.exe}"
 TARGET=esp32s3_node.designs.node.Esp32S3Node
 export PYTHONUNBUFFERED=1
 for i in $(seq 1 40); do

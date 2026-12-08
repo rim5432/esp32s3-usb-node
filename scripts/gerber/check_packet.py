@@ -28,7 +28,9 @@ layers.
 from __future__ import annotations
 
 import json
+import shutil
 import sys
+import zipfile
 from itertools import combinations
 from pathlib import Path
 
@@ -102,11 +104,38 @@ def _find(folder: Path, *ends: str) -> Path | None:
     return None
 
 
+def packet_folder(path: str | Path) -> Path:
+    """The folder holding a packet's files.
+
+    The exporter leaves one ``*-gerber.zip``; give this either that zip, the
+    folder holding it, or an already-unpacked folder. A zip is unpacked into a
+    sibling folder named after it (``...-gerber``), so the report can name where
+    it read from.
+    """
+    path = Path(path)
+    if path.is_file() and path.suffix.lower() == ".zip":
+        return _unpack(path)
+    if path.is_dir() and _find(path, ".GTL") is None:
+        archives = sorted(path.glob("*.zip"))
+        if archives:
+            return _unpack(archives[0])
+    return path
+
+
+def _unpack(archive: Path) -> Path:
+    target = archive.with_name(archive.stem)
+    if target.exists():
+        shutil.rmtree(target)
+    with zipfile.ZipFile(archive) as bundle:
+        bundle.extractall(target)
+    return target
+
+
 class Packet:
     """The files of one exported packet, read."""
 
     def __init__(self, folder: str | Path):
-        self.folder = Path(folder)
+        self.folder = packet_folder(folder)
         f = self.folder
         self.outline_file = _find(f, ".GKO")
         self.top_copper = Gerber(_find(f, ".GTL"))

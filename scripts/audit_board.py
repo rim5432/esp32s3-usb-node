@@ -51,10 +51,26 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+SKILL_SCRIPTS = Path("skills") / "jitx-interactive-layout" / "scripts"
+
+
+def _skills_scripts(start: Path) -> Path:
+    """The interactive-layout skill's scripts.
+
+    Inside a workspace (``.jitx-workspace`` above this project) the skills live
+    once, at the workspace root; a project cloned on its own keeps its own
+    ``.third_party``. Both layouts are supported, so the gates and the
+    published repository work the same.
+    """
+    skills = Path(".third_party") / "jitx-skills"
+    for parent in (start, *start.parents):
+        if (parent / ".jitx-workspace").is_file() or (parent / skills).is_dir():
+            return parent / skills / SKILL_SCRIPTS
+    return start / skills / SKILL_SCRIPTS
+
+
 sys.path.insert(0, str(ROOT / "scripts" / "layout"))
-sys.path.insert(
-    0, str(ROOT / ".third_party" / "jitx-skills" / "skills" / "jitx-interactive-layout" / "scripts")
-)
+sys.path.insert(0, str(_skills_scripts(ROOT)))
 
 import check_copper  # noqa: E402
 import dump_copper  # noqa: E402

@@ -28,6 +28,14 @@ dev = [
   "pymupdf>=1.24",
 ]
 
+[tool.jitx]
+# `jitx design find` and `jitx build-all` import every .py file they walk, so a
+# scan of the project root would execute the session scripts (summary.py runs
+# `jitx design exec` at import). Keep discovery inside the design package.
+# `exclude` compares bare names at any depth, so list only names the package
+# does not use: `designs` is left out on purpose (esp32s3_node/designs).
+exclude = ["scripts"]
+
 [tool.jitx.parts]
 # JLCPCB/LCSC catalogue only: no approved CSV and no `ideal`, so a passive the
 # catalogue cannot supply fails the build instead of becoming an IDEAL- stand-in.
