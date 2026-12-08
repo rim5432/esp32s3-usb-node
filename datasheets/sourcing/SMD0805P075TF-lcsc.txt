@@ -1,0 +1,16 @@
+Sourcing-channel evidence for SMD0805P075TF (LCSC C20979)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        SMD0805P075TF
+Manufacturer:         RUILON(Shenzhen Ruilongyuan Elec)
+Package (catalogue):  0805
+Assembly library:     extended
+Stock:                26033
+Min order qty:        1
+Min assembly qty:     5
+Description:          -40℃~+85℃ 1.5A 1.5mm 1mm 2.2mm 200ms 35A 385mΩ 600mW 6V 70mΩ 750mA 0805 Resettable Fuses ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_2403081022_RUILON-Shenzhen-Ruilongyuan-Elec-SMD0805P075TF_C20979.pdf
+Product page:         https://jlcpcb.com/partdetail/C20979
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.

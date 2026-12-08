@@ -1,0 +1,16 @@
+Sourcing-channel evidence for TYPE-C-31-M-12 (LCSC C165948)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        TYPE-C-31-M-12
+Manufacturer:         Korean Hroparts Elec
+Package (catalogue):  SMD
+Assembly library:     extended
+Stock:                350821
+Min order qty:        1
+Min assembly qty:     2
+Description:          -30℃~+80℃ 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_2205251630_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948.pdf
+Product page:         https://jlcpcb.com/partdetail/C165948
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.

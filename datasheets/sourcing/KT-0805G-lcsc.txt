@@ -1,0 +1,16 @@
+Sourcing-channel evidence for KT-0805G (LCSC C2297)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        KT-0805G
+Manufacturer:         Hubei KENTO Elec
+Package (catalogue):  0805
+Assembly library:     basic
+Stock:                3696367
+Min order qty:        1
+Min assembly qty:     20
+Description:          -40℃~+85℃ 100mW 120° 2.6V~3.1V 430mcd 513nm~528nm 525nm 5mA Discrete Diode Emerald Green Water Clear 0805 LED Indication - Discrete ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf
+Product page:         https://jlcpcb.com/partdetail/C2297
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.

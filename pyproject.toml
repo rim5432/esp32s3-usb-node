@@ -1,0 +1,59 @@
+# pyproject.toml
+
+[build-system]
+requires = [
+  "hatchling>=1.27.0,<2.0",
+  "hatch-vcs>=0.4.0,<0.5.0"
+]
+build-backend = "hatchling.build"
+
+[project]
+name = "esp32s3_node"
+version = "0.1"
+dependencies = [
+  "jitx>=4.6,<4.7",
+  "jitxlib-standard>=4.6,<4.7",
+  "jitxlib-parts>=2,<3",
+  "jitxlib-jlcpcb>=4,<5",
+  "eseries>=1.2.1,<2",
+  # Worked patterns the design mirrors (js3_pin_assignment).
+  "jitxexamples>=2.1,<2.2",
+]
+requires-python = ">=3.12"
+
+[dependency-groups]
+dev = [
+  "ruff>=0.9",
+  "pyright>=1.1.390",
+  "pymupdf>=1.24",
+]
+
+[tool.jitx.parts]
+# JLCPCB/LCSC catalogue only: no approved CSV and no `ideal`, so a passive the
+# catalogue cannot supply fails the build instead of becoming an IDEAL- stand-in.
+chain = ["jlcpcb"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# The two quality-gate scripts are verbatim copies from jitx-skills (see
+# scripts/apply_patches.py's sibling notes in the report); keep them pristine.
+extend-exclude = ["scripts/check.py", "scripts/grep_gates.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "RUF"]
+ignore = [
+  "UP007", # keep annotations runtime-evaluable: JITX instantiates annotated code
+]
+
+[tool.ruff.lint.per-file-ignores]
+# RUF012 flags class-body port arrays (`GND = [Port() for _ in range(n)]`), which
+# are JITX's declaration model; moving them into __init__ breaks the component.
+"esp32s3_node/**" = ["RUF012"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+pythonPlatform = "Windows"
+typeCheckingMode = "standard"
+reportMissingImports = true
+reportMissingTypeStubs = false

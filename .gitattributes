@@ -1,0 +1,3 @@
+# Normalize text on commit; keep binary documents byte-for-byte.
+* text=auto
+*.pdf binary

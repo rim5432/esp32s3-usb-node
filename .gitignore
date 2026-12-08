@@ -1,0 +1,40 @@
+# Ignore all hidden files/folders by default
+.*
+
+# Whitelist specific dotfiles/folders
+!.gitignore
+!.gitattributes
+!.vscode/
+
+# Ignore everything in .venv
+.venv/*
+
+.DS_Store
+__pycache__/
+
+# Data Cache - Files that don't need to be version controlled.
+designs/**/cache/
+designs/**/design-info/stable.design.backup*
+designs/**/design-info/physical-layout.design~
+
+# part cache does not need to be stored in Git
+parts-db/
+.venv/
+
+# Generated board preview
+/board.html
+
+# Fabrication output and gate reports are build products: regenerate them,
+# never track them (they carry absolute paths from the machine that ran them).
+/production/
+/reports/
+
+# Vendor datasheets are linked from the README, not redistributed: their
+# terms are the vendors' to set.
+/docs/*.pdf
+
+# Verbatim copies of the JITX Skills quality gates (proprietary, see
+# .third_party/jitx-skills/LICENSE): kept locally to run the gates, never
+# published.
+/scripts/check.py
+/scripts/grep_gates.py

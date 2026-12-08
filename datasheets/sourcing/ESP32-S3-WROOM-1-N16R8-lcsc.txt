@@ -1,0 +1,16 @@
+Sourcing-channel evidence for ESP32-S3-WROOM-1-N16R8 (LCSC C2913202)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        ESP32-S3-WROOM-1-N16R8
+Manufacturer:         Espressif Systems
+Package (catalogue):  SMD,25.5x18mm
+Assembly library:     extended
+Stock:                40597
+Min order qty:        1
+Min assembly qty:     0
+Description:          -103.5dBm -40℃~+65℃ 2.4GHz 20.5dBm 355mA 3V~3.6V 95mA ESP32-S3R8 On-board PCB Antenna UART、SPI、I2C、GPIO、I2S、USB SMD,25.5x18mm WiFi Modules ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_2411121101_Espressif-Systems-ESP32-S3-WROOM-1-N16R8_C2913202.pdf
+Product page:         https://jlcpcb.com/partdetail/C2913202
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.

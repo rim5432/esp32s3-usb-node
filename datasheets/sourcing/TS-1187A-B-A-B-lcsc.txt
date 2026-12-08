@@ -1,0 +1,16 @@
+Sourcing-channel evidence for TS-1187A-B-A-B (LCSC C318884)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        TS-1187A-B-A-B
+Manufacturer:         XKB Connection
+Package (catalogue):  SMD-4P,5.1x5.1mm
+Assembly library:     basic
+Stock:                429433
+Min order qty:        1
+Min assembly qty:     5
+Description:          -30℃~+85℃ 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf
+Product page:         https://jlcpcb.com/partdetail/C318884
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.

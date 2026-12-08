@@ -1,0 +1,16 @@
+Sourcing-channel evidence for AP2112K-3.3TRG1 (LCSC C51118)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        AP2112K-3.3TRG1
+Manufacturer:         Diodes Incorporated
+Package (catalogue):  SOT-25-5
+Assembly library:     extended
+Stock:                22968
+Min order qty:        1
+Min assembly qty:     5
+Description:          -40℃~+85℃@(Ta) 1 250mV@(600mA) 3.3V 50uVrms 55uA 600mA 65dB@(1kHz) 6V Fixed Over Current Protection、Thermal Shutdown、Enable control Positive SOT-25-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Diodes-Incorporated-AP2112K-3-3TRG1_C51118.pdf
+Product page:         https://jlcpcb.com/partdetail/C51118
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.

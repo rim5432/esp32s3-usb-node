@@ -1,0 +1,16 @@
+Sourcing-channel evidence for PZ254V-11-06P (LCSC C492405)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        PZ254V-11-06P
+Manufacturer:         XFCN
+Package (catalogue):  Plugin,P=2.54mm
+Assembly library:     extended
+Stock:                109000
+Min order qty:        1
+Min assembly qty:     2
+Description:          -40℃~+105℃ 1 1x6P 2.54mm 2.5mm 250V 3A 3mm 6.1mm 6P Black Brass Gold Square pin Through Hole Plugin,P=2.54mm Pin Headers ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_2003191006_XFCN-PZ254V-11-06P_C492405.pdf
+Product page:         https://jlcpcb.com/partdetail/C492405
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.

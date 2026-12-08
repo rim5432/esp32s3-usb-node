@@ -1,0 +1,645 @@
+{
+ "schema_version": 1,
+ "digest_version": 1,
+ "chains": {
+  "main": {
+   "digest": "78e0877fced9897dbddba5c080ab36af4fcf283b4d438b2b3a65485b504496aa",
+   "providers": [
+    "jlcpcb"
+   ]
+  }
+ },
+ "entries": [
+  {
+   "digest": "ffbbb6982da4d97dc51511505464606067c2f7a3dd562e6b21e4c834e8015afd",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "capacitor(capacitance=1 microfarad, case=OneOf(0603, 0805, 1206), rated_voltage_dc=>=10 volt, temperature_coefficient_code=OneOf(X7R, X5R), rank=(min(library), min(case)))",
+   "filters": {
+    "capacitance": [
+     "Exactly",
+     [
+      "q",
+      "1 microfarad"
+     ]
+    ],
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "rated_voltage_dc": [
+     "Range",
+     [
+      "q",
+      "10 volt"
+     ],
+     null
+    ],
+    "temperature_coefficient_code": [
+     "OneOf",
+     [
+      "X7R",
+      "X5R"
+     ]
+    ]
+   },
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "CL10A105KB8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "category": "capacitor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "capacitance": [
+      "q",
+      "1.0 microfarad"
+     ],
+     "case": "0603",
+     "lcsc": "C15849",
+     "library": "basic",
+     "rated_voltage_dc": [
+      "q",
+      "50.0 volt"
+     ],
+     "temperature_coefficient_code": "X5R",
+     "tolerance": 0.1
+    },
+    "provider_ref": "C15849"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf",
+    "description": "1uF 50V X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "stock": 13811534,
+    "price": 0.0046,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C15849"
+   }
+  },
+  {
+   "digest": "b0cbac27c34e0b13ee41b3db429ecf81b7c230c599ab49cef2f52a45c0f3f7fa",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "capacitor(capacitance=10 microfarad, case=OneOf(0603, 0805, 1206), rated_voltage_dc=>=10 volt, temperature_coefficient_code=OneOf(X7R, X5R), rank=(min(library), min(case)))",
+   "filters": {
+    "capacitance": [
+     "Exactly",
+     [
+      "q",
+      "10 microfarad"
+     ]
+    ],
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "rated_voltage_dc": [
+     "Range",
+     [
+      "q",
+      "10 volt"
+     ],
+     null
+    ],
+    "temperature_coefficient_code": [
+     "OneOf",
+     [
+      "X7R",
+      "X5R"
+     ]
+    ]
+   },
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "CL10A106KP8NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "category": "capacitor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "capacitance": [
+      "q",
+      "10.0 microfarad"
+     ],
+     "case": "0603",
+     "lcsc": "C19702",
+     "library": "basic",
+     "rated_voltage_dc": [
+      "q",
+      "10.0 volt"
+     ],
+     "temperature_coefficient_code": "X5R",
+     "tolerance": 0.1
+    },
+    "provider_ref": "C19702"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf",
+    "description": "10V 10uF X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "stock": 9291394,
+    "price": 0.0058,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C19702"
+   }
+  },
+  {
+   "digest": "f23c419ea4bbbdc36ba39ac66cc76a34c0cd9c7b326c3967243b807d00e0d2ef",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "capacitor(capacitance=22 microfarad, case=OneOf(0603, 0805, 1206), rated_voltage_dc=>=10 volt, temperature_coefficient_code=OneOf(X7R, X5R), rank=(min(library), min(case)))",
+   "filters": {
+    "capacitance": [
+     "Exactly",
+     [
+      "q",
+      "22 microfarad"
+     ]
+    ],
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "rated_voltage_dc": [
+     "Range",
+     [
+      "q",
+      "10 volt"
+     ],
+     null
+    ],
+    "temperature_coefficient_code": [
+     "OneOf",
+     [
+      "X7R",
+      "X5R"
+     ]
+    ]
+   },
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "CL21A226MAQNNNE",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "category": "capacitor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "capacitance": [
+      "q",
+      "22.0 microfarad"
+     ],
+     "case": "0805",
+     "lcsc": "C45783",
+     "library": "basic",
+     "rated_voltage_dc": [
+      "q",
+      "25.0 volt"
+     ],
+     "temperature_coefficient_code": "X5R",
+     "tolerance": 0.2
+    },
+    "provider_ref": "C45783"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf",
+    "description": "22uF 25V X5R \u00b120% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "stock": 4224853,
+    "price": 0.0497,
+    "min_order_qty": 1,
+    "min_assembly_qty": 5,
+    "product_url": "https://jlcpcb.com/partdetail/C45783"
+   }
+  },
+  {
+   "digest": "9d02c9d5e6f617598d051f43557dd3bdfd222d113cdb3c5f2a44d551f731ccbe",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "resistor(case=OneOf(0603, 0805, 1206), resistance=1 kiloohm, tolerance=<=0.01, rank=(min(library), min(case)))",
+   "filters": {
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "resistance": [
+     "Exactly",
+     [
+      "q",
+      "1 kiloohm"
+     ]
+    ],
+    "tolerance": [
+     "Range",
+     null,
+     0.01
+    ]
+   },
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "0603WAF1001T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "category": "resistor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "case": "0603",
+     "composition": "Thick Film Resistor",
+     "lcsc": "C21190",
+     "library": "basic",
+     "max_power": [
+      "q",
+      "100.0 milliwatt"
+     ],
+     "rated_voltage_dc": [
+      "q",
+      "75.0 volt"
+     ],
+     "resistance": [
+      "q",
+      "1.0 kiloohm"
+     ],
+     "tcr": [
+      "q",
+      "100.0 / megakelvin"
+     ],
+     "tolerance": 0.01
+    },
+    "provider_ref": "C21190"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf",
+    "description": "-55\u2103~+155\u2103 100mW 1k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+    "stock": 30031228,
+    "price": 0.0007,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C21190"
+   }
+  },
+  {
+   "digest": "c06f479472cfd87436282fd9576e1a5313b4dbfae4e9d1b9b2675860b8c38453",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "resistor(case=OneOf(0603, 0805, 1206), resistance=10 kiloohm, tolerance=<=0.01, rank=(min(library), min(case)))",
+   "filters": {
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "resistance": [
+     "Exactly",
+     [
+      "q",
+      "10 kiloohm"
+     ]
+    ],
+    "tolerance": [
+     "Range",
+     null,
+     0.01
+    ]
+   },
+   "adopted_from": "0cde88415971817a7918e957be6825e9369e26bb38adb667f706df1380b8cc4f",
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "0603WAF1002T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "category": "resistor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "case": "0603",
+     "composition": "Thick Film Resistor",
+     "lcsc": "C25804",
+     "library": "basic",
+     "max_power": [
+      "q",
+      "100.0 milliwatt"
+     ],
+     "rated_voltage_dc": [
+      "q",
+      "75.0 volt"
+     ],
+     "resistance": [
+      "q",
+      "10.0 kiloohm"
+     ],
+     "tcr": [
+      "q",
+      "100.0 / megakelvin"
+     ],
+     "tolerance": 0.01
+    },
+    "provider_ref": "C25804"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf",
+    "description": "-55\u2103~+155\u2103 100mW 10k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+    "stock": 48504333,
+    "price": 0.001,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C25804"
+   }
+  },
+  {
+   "digest": "3af49fbd4431d9c46face1b788040e0173b4a0a99285dae1bf77dc5b1f603907",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "resistor(case=OneOf(0603, 0805, 1206), resistance=220 ohm, tolerance=<=0.01, rank=(min(library), min(case)))",
+   "filters": {
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "resistance": [
+     "Exactly",
+     [
+      "q",
+      "220 ohm"
+     ]
+    ],
+    "tolerance": [
+     "Range",
+     null,
+     0.01
+    ]
+   },
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "0603WAF2200T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "category": "resistor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "case": "0603",
+     "composition": "Thick Film Resistor",
+     "lcsc": "C22962",
+     "library": "basic",
+     "max_power": [
+      "q",
+      "100.0 milliwatt"
+     ],
+     "rated_voltage_dc": [
+      "q",
+      "75.0 volt"
+     ],
+     "resistance": [
+      "q",
+      "220.0 ohm"
+     ],
+     "tcr": [
+      "q",
+      "100.0 / megakelvin"
+     ],
+     "tolerance": 0.01
+    },
+    "provider_ref": "C22962"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF2200T5E_C22962.pdf",
+    "description": "-55\u2103~+155\u2103 100mW 220\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+    "stock": 3467264,
+    "price": 0.0008,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C22962"
+   }
+  },
+  {
+   "digest": "289aca2f35721c4cba5f53ebe9774bd1138e53332d78aaabd7673836957b0408",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "resistor(case=OneOf(0603, 0805, 1206), resistance=4.7 kiloohm, tolerance=<=0.01, rank=(min(library), min(case)))",
+   "filters": {
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "resistance": [
+     "Exactly",
+     [
+      "q",
+      "4.7 kiloohm"
+     ]
+    ],
+    "tolerance": [
+     "Range",
+     null,
+     0.01
+    ]
+   },
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "0603WAF4701T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "category": "resistor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "case": "0603",
+     "composition": "Thick Film Resistor",
+     "lcsc": "C23162",
+     "library": "basic",
+     "max_power": [
+      "q",
+      "100.0 milliwatt"
+     ],
+     "rated_voltage_dc": [
+      "q",
+      "75.0 volt"
+     ],
+     "resistance": [
+      "q",
+      "4.7 kiloohm"
+     ],
+     "tcr": [
+      "q",
+      "100.0 / megakelvin"
+     ],
+     "tolerance": 0.01
+    },
+    "provider_ref": "C23162"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf",
+    "description": "-55\u2103~+155\u2103 100mW 4.7k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+    "stock": 20737778,
+    "price": 0.0009,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C23162"
+   }
+  },
+  {
+   "digest": "e5fea63173eaf0a00adb6634602d3bb7ca99066f22f53c5001b1023aee5ab040",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "resistor(case=OneOf(0603, 0805, 1206), resistance=5.1 kiloohm, tolerance=<=0.01, rank=(min(library), min(case)))",
+   "filters": {
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "resistance": [
+     "Exactly",
+     [
+      "q",
+      "5.1 kiloohm"
+     ]
+    ],
+    "tolerance": [
+     "Range",
+     null,
+     0.01
+    ]
+   },
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "0603WAF5101T5E",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "category": "resistor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "case": "0603",
+     "composition": "Thick Film Resistor",
+     "lcsc": "C23186",
+     "library": "basic",
+     "max_power": [
+      "q",
+      "100.0 milliwatt"
+     ],
+     "rated_voltage_dc": [
+      "q",
+      "75.0 volt"
+     ],
+     "resistance": [
+      "q",
+      "5.1 kiloohm"
+     ],
+     "tcr": [
+      "q",
+      "100.0 / megakelvin"
+     ],
+     "tolerance": 0.01
+    },
+    "provider_ref": "C23186"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf",
+    "description": "-55\u2103~+155\u2103 100mW 5.1k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+    "stock": 15021678,
+    "price": 0.0007,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C23186"
+   }
+  },
+  {
+   "digest": "0f77cdb0a6cac51fcce605e247072ad233dcb0d7ecedae2c35a404151c0ab7f2",
+   "chain": "main",
+   "lock_scope": "",
+   "query": "capacitor(capacitance=100 nanofarad, case=OneOf(0603, 0805, 1206), rated_voltage_dc=>=10 volt, temperature_coefficient_code=OneOf(X7R, X5R), rank=(min(library), min(case)))",
+   "filters": {
+    "capacitance": [
+     "Exactly",
+     [
+      "q",
+      "100 nanofarad"
+     ]
+    ],
+    "case": [
+     "OneOf",
+     [
+      "0603",
+      "0805",
+      "1206"
+     ]
+    ],
+    "rated_voltage_dc": [
+     "Range",
+     [
+      "q",
+      "10 volt"
+     ],
+     null
+    ],
+    "temperature_coefficient_code": [
+     "OneOf",
+     [
+      "X7R",
+      "X5R"
+     ]
+    ]
+   },
+   "adopted_from": "be96e5e00cab732709a0b8cee301280901f3d42e35947c79ae90ea6a602267b4",
+   "provider": "jlcpcb",
+   "identity": {
+    "mpn": "CC0603KRX7R9BB104",
+    "manufacturer": "YAGEO",
+    "category": "capacitor",
+    "provider": "jlcpcb",
+    "attributes": {
+     "capacitance": [
+      "q",
+      "100.0 nanofarad"
+     ],
+     "case": "0603",
+     "lcsc": "C14663",
+     "library": "basic",
+     "rated_voltage_dc": [
+      "q",
+      "50.0 volt"
+     ],
+     "temperature_coefficient_code": "X7R",
+     "tolerance": 0.1
+    },
+    "provider_ref": "C14663"
+   },
+   "payload": {
+    "v": 1,
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf",
+    "description": "100nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "stock": 33631618,
+    "price": 0.0023,
+    "min_order_qty": 1,
+    "min_assembly_qty": 20,
+    "product_url": "https://jlcpcb.com/partdetail/C14663"
+   }
+  }
+ ]
+}

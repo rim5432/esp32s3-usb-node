@@ -1,0 +1,16 @@
+Sourcing-channel evidence for KT-0603R (LCSC C2286)
+Source: https://jlcpcb.com/api/overseas-pcb-order (JLCPCB SMT component list, read at build time)
+Catalogue MPN:        KT-0603R
+Manufacturer:         Hubei KENTO Elec
+Package (catalogue):  0603
+Assembly library:     basic
+Stock:                10215230
+Min order qty:        1
+Min assembly qty:     20
+Description:          -40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 LED Indication - Discrete ROHS
+Datasheet URL:        https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf
+Product page:         https://jlcpcb.com/partdetail/C2286
+
+The manufacturer's datasheet in docs/ outranks this row for pinouts
+and land-pattern dimensions; this file records only what the
+assembly catalogue says about the part being ordered.
